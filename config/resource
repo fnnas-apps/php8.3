@@ -1,0 +1,12 @@
+{
+  "data-share": {
+    "shares": [
+      {
+        "name": "php8.3"
+      },
+      {
+        "name": "php8.3/data"
+      }
+    ]
+  }
+}
